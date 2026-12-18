@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Astronomi 3D</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="toolbar">
+      <label class="speed">
+        <span>Speed</span>
+        <input type="range" id="animation-speed" min="0" max="5" step="0.1" value="1" />
+        <output for="animation-speed"></output>
+      </label>
+      <div class="tool-row">
+        <button type="button" class="tool-btn" id="scale-toggle" aria-pressed="false">⇄ Real scale</button>
+        <button type="button" class="tool-btn" id="recenter">⌖ Re-center</button>
+      </div>
+      <button type="button" class="tool-btn" id="compare">⚖ Compare two planets</button>
+      <p class="scale-note" hidden>
+        <strong>Real scale.</strong> If the Sun were a football (22 cm), Earth would be a 2 mm peppercorn 24 m away, and Neptune would be 710 m away.
+        That is why diagrams are never to scale. Switch back to Visual scale to inspect a planet.
+      </p>
+    </div>
+    <button type="button" class="tool-btn about-btn" id="about-open">ⓘ About</button>
+    <dialog class="about" id="about" aria-labelledby="about-title">
+      <div class="holo-eyebrow">ABOUT // FINAL PROJECT GRAFIKA KOMPUTER 2026</div>
+      <h2 id="about-title">Astronomi 3D</h2>
+      <p>
+        An interactive 3D explorer of the Solar System for students learning Tata Surya (IPA, SMP–SMA).
+        Fly around the Sun and the eight planets, open any planet for its facts and phenomena,
+        compare two planets at their true relative size, and drop a ball to feel how gravity differs between worlds.
+      </p>
+      <p class="about-meta">Built with Three.js + Vite · Textures: Solar System Scope (CC BY 4.0), ESO / S. Brunier (CC BY 4.0)</p>
+      <div class="holo-eyebrow">TEAM // JOB DIVISION</div>
+      <table class="about-team">
+        <thead><tr><th>Name</th><th>NRP</th><th>Role</th></tr></thead>
+        <tbody>
+          <tr><td>Bramantya Saputra</td><td>5025241098</td><td>Planet: Mars & Earth (include moon)</td></tr>
+          <tr><td>Uwais Achmad</td><td>5025241103</td><td>Planet: Uranus & Neptune</td></tr>
+          <tr><td>Aminudin Wijaya</td><td>5025241242</td><td>Planet: Mercury & Venus</td></tr>
+          <tr><td>Farrel Jevanius Tjandra</td><td>5025241259</td><td>Planet: Jupiter & Saturn</td></tr>
+          <tr class="about-together"><td>All members</td><td>—</td><td>Shared work (planning, testing, report, video), fixing the sun and UI</td></tr>
+        </tbody>
+      </table>
+      <form method="dialog"><button class="holo-btn">Close <kbd>Esc</kbd></button></form>
+    </dialog>
+    <div class="hud">
+      <strong>Astronomi 3D</strong>
+      Click a planet to inspect · Drag to orbit · Scroll to zoom<br />
+      <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move · <kbd>Q</kbd><kbd>E</kbd> down / up · hold <kbd>Shift</kbd> to go faster
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

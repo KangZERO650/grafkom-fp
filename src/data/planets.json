@@ -1,0 +1,597 @@
+{
+  "sun": {
+    "id": "sun",
+    "name": "Sun",
+    "texture": "2k_sun.jpg",
+    "radius": 5,
+    "g": 274,
+    "summary": "The star at the center of the Solar System, holding 99.8% of its mass.",
+    "facts": [
+      [
+        "Diameter",
+        "1,392,700 km (109 × Earth)"
+      ],
+      [
+        "Mass",
+        "1.99 × 10³⁰ kg (333,000 × Earth)"
+      ],
+      [
+        "Surface temp",
+        "about 5,500 °C"
+      ],
+      [
+        "Core temp",
+        "about 15 million °C"
+      ],
+      [
+        "Rotation",
+        "~25 days at the equator, ~35 at the poles"
+      ],
+      [
+        "Age",
+        "about 4.6 billion years"
+      ],
+      [
+        "Made of",
+        "73% hydrogen, 25% helium (by mass)"
+      ],
+      [
+        "Light to Earth",
+        "8 min 20 s"
+      ]
+    ],
+    "funFact": "About 1.3 million Earths could fit inside the Sun.",
+    "phenomena": [
+      {
+        "id": "solarFlare",
+        "label": "Solar flare",
+        "text": "A solar flare is a sudden burst of energy when twisted magnetic field lines above a sunspot snap and reconnect. Plasma rises along magnetic loops, and a coronal mass ejection (CME) can throw a cloud of charged particles into space. The flare's light reaches Earth in about 8 minutes; a CME takes 1 to 3 days and can cause auroras."
+      }
+    ],
+    "real": {
+      "radius": 109.2
+    }
+  },
+  "planets": [
+    {
+      "id": "mercury",
+      "name": "Mercury",
+      "texture": "2k_mercury.jpg",
+      "radius": 0.38,
+      "distance": 10,
+      "orbitDays": 87.97,
+      "dayHours": 1407.6,
+      "tiltDeg": 0.03,
+      "moons": [],
+      "g": 3.7,
+      "summary": "The smallest and innermost planet, scarred by craters and extreme temperatures.",
+      "facts": [
+        [
+          "Diameter",
+          "4,879 km"
+        ],
+        [
+          "Mass",
+          "3.30 × 10²³ kg (0.055 × Earth)"
+        ],
+        [
+          "Distance from Sun",
+          "0.39 AU · 57.9 million km"
+        ],
+        [
+          "Day length",
+          "58 d 15 h"
+        ],
+        [
+          "Year length",
+          "88 Earth days"
+        ],
+        [
+          "Average temp",
+          "167 °C (−180 to 430 °C)"
+        ],
+        [
+          "Moons",
+          "0"
+        ],
+        [
+          "Atmosphere",
+          "Virtually none (thin exosphere)"
+        ]
+      ],
+      "funFact": "One sunrise-to-sunrise day on Mercury lasts 176 Earth days — twice as long as its 88-day year.",
+      "phenomena": [
+        {
+          "id": "sodiumTail",
+          "label": "Sodium tail",
+          "mode": "toggle",
+          "text": "Mercury has no thick atmosphere, only a thin exosphere containing sodium atoms knocked loose by sunlight and micrometeoroids. Solar radiation pressure pushes those atoms straight away from the Sun, forming a glowing yellow-orange comet-like tail millions of kilometers long.",
+          "video": {
+            "src": "videos/mercury_sodium_tail_stereo.mp4",
+            "caption": "Real spacecraft observations from NASA's STEREO mission showing Mercury gliding across the starfield with a faint, comet-like tail of sodium atoms pushed away from the Sun by solar radiation pressure.",
+            "credit": "NASA / NRL / STEREO (HI-1). Public domain."
+          }
+        }
+      ],
+      "real": {
+        "radius": 0.383,
+        "distance": 0.387
+      }
+    },
+    {
+      "id": "venus",
+      "name": "Venus",
+      "texture": "venus_surface.jpg",
+      "atmosphere": {
+        "color": "#f4c56a",
+        "intensity": 0.75,
+        "power": 3,
+        "scale": 1.14
+      },
+      "radius": 0.95,
+      "distance": 14.5,
+      "orbitDays": 224.7,
+      "dayHours": -5832.5,
+      "tiltDeg": 2.64,
+      "moons": [],
+      "g": 8.87,
+      "summary": "Earth's near-twin in size, wrapped in crushing sulfuric acid clouds and extreme heat.",
+      "facts": [
+        [
+          "Diameter",
+          "12,104 km"
+        ],
+        [
+          "Mass",
+          "4.87 × 10²⁴ kg (0.82 × Earth)"
+        ],
+        [
+          "Distance from Sun",
+          "0.72 AU · 108.2 million km"
+        ],
+        [
+          "Day length",
+          "243 Earth days (retrograde)"
+        ],
+        [
+          "Year length",
+          "225 Earth days"
+        ],
+        [
+          "Average temp",
+          "464 °C"
+        ],
+        [
+          "Moons",
+          "0"
+        ],
+        [
+          "Atmosphere",
+          "96.5% carbon dioxide, super dense"
+        ]
+      ],
+      "funFact": "Despite being farther from the Sun than Mercury, Venus is the hottest planet at 464 °C due to a runaway greenhouse effect.",
+      "phenomena": [
+        {
+          "id": "doubleVortex",
+          "label": "Polar double vortex",
+          "mode": "toggle",
+          "text": "At both of Venus's poles, fast super-rotating winds spiral inward and sink, forming permanent, giant double-eyed cyclones about 2,000 km wide. Resembling a glowing S-shaped dipole in infrared light, the twin eyes open windows deep into Venus's hot lower atmosphere while spinning around each pole in roughly 2.5 Earth days.",
+          "video": {
+            "src": "videos/venus_double_vortex_express.mp4",
+            "caption": "Real infrared observations from ESA's Venus Express spacecraft (VIRTIS) showing the swirling double-eyed polar vortex at Venus's south pole. Bright orange-yellow spots reveal heat glowing up from deeper atmospheric layers beneath the sulfuric acid cloud deck.",
+            "credit": "ESA / INAF-IASF, Rome, Italy, and Observatoire de Paris, France (Venus Express / VIRTIS)."
+          }
+        }
+      ],
+      "real": {
+        "radius": 0.949,
+        "distance": 0.723
+      }
+    },
+    {
+      "id": "earth",
+      "name": "Earth",
+      "texture": "2k_earth_daymap.jpg",
+      "clouds": "2k_earth_clouds.jpg",
+      "radius": 1,
+      "distance": 20,
+      "orbitDays": 365.25,
+      "dayHours": 23.93,
+      "tiltDeg": 23.44,
+      "moons": [
+        {
+          "id": "moon",
+          "name": "Moon",
+          "texture": "2k_moon.jpg",
+          "radius": 0.27,
+          "distance": 2.6,
+          "orbitDays": 27.32,
+          "g": 1.62,
+          "real": {
+            "radius": 0.273,
+            "distance": 60.3
+          }
+        }
+      ],
+      "g": 9.81,
+      "summary": "The only known world with liquid water on its surface and life.",
+      "facts": [
+        [
+          "Diameter",
+          "12,742 km"
+        ],
+        [
+          "Mass",
+          "5.97 × 10²⁴ kg"
+        ],
+        [
+          "Distance from Sun",
+          "1.00 AU · 149.6 million km"
+        ],
+        [
+          "Day length",
+          "23 h 56 min"
+        ],
+        [
+          "Year length",
+          "365.25 days"
+        ],
+        [
+          "Average temp",
+          "15 °C"
+        ],
+        [
+          "Moons",
+          "1 (the Moon)"
+        ],
+        [
+          "Atmosphere",
+          "78% nitrogen, 21% oxygen"
+        ]
+      ],
+      "funFact": "Earth's 23.4° tilt, not its distance from the Sun, is what causes the seasons.",
+      "phenomena": [
+        {
+          "id": "aurora",
+          "label": "Aurora",
+          "text": "Charged particles from the Sun (the solar wind, or a CME after a solar flare) are caught by Earth's magnetic field and guided along its field lines down toward the poles. About 100 to 300 km up, they hit the air and make it glow: oxygen shines green lower down and red higher up, nitrogen adds purple and blue. From space, the aurora forms a ring around each magnetic pole, best seen on the night side.",
+          "video": {
+            "src": "videos/earth_aurora_iss.webm",
+            "caption": "Aurora australis (southern lights) photographed from the International Space Station as it flies over the night side of Earth. The green glow is oxygen about 100 to 250 km up; the station flies just above it.",
+            "credit": "NASA Scientific Visualization Studio (SVS 31281), ISS crew photos. Public domain. Via Wikimedia Commons."
+          }
+        }
+      ],
+      "real": {
+        "radius": 1,
+        "distance": 1
+      }
+    },
+    {
+      "id": "mars",
+      "name": "Mars",
+      "texture": "2k_mars.jpg",
+      "radius": 0.53,
+      "distance": 30,
+      "orbitDays": 687,
+      "dayHours": 24.62,
+      "tiltDeg": 25.19,
+      "moons": [],
+      "g": 3.71,
+      "summary": "A cold desert world with the tallest volcano in the Solar System.",
+      "facts": [
+        [
+          "Diameter",
+          "6,779 km"
+        ],
+        [
+          "Mass",
+          "6.42 × 10²³ kg (0.11 × Earth)"
+        ],
+        [
+          "Distance from Sun",
+          "1.52 AU · 227.9 million km"
+        ],
+        [
+          "Day length",
+          "24 h 37 min"
+        ],
+        [
+          "Year length",
+          "687 Earth days"
+        ],
+        [
+          "Average temp",
+          "−63 °C"
+        ],
+        [
+          "Moons",
+          "2 (Phobos, Deimos)"
+        ],
+        [
+          "Atmosphere",
+          "95% carbon dioxide, very thin"
+        ]
+      ],
+      "funFact": "Olympus Mons is about 22 km high, nearly 2.5 × the height of Mount Everest.",
+      "phenomena": [
+        {
+          "id": "dustStorm",
+          "label": "Global dust storm",
+          "text": "Mars's dust is as fine as flour. With gravity only 38% of Earth's, winds can lift it high and keep it in the air for weeks. Storms often start in the southern hemisphere during southern summer, when Mars is closest to the Sun, and every few years one grows until it covers the whole planet. In 2018 a global storm blocked the sunlight that powered NASA's Opportunity rover, and its mission ended.",
+          "video": {
+            "src": "videos/mars_dust_storm_mex.webm",
+            "caption": "A real dust storm moving across Amazonis Planitia on Mars, seen from orbit by ESA's Mars Express. The pale swirling cloud is dust lifted by the wind.",
+            "credit": "ESA/DLR/FU Berlin, processing by Andrea Luck. CC BY 2.0. Via Wikimedia Commons."
+          }
+        }
+      ],
+      "real": {
+        "radius": 0.532,
+        "distance": 1.524
+      }
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "texture": "2k_jupiter.jpg",
+      "radius": 3.2,
+      "distance": 48,
+      "orbitDays": 4332.59,
+      "dayHours": 9.93,
+      "tiltDeg": 3.13,
+      "moons": [],
+      "g": 24.79,
+      "summary": "The largest planet, a gas giant with a storm bigger than Earth.",
+      "facts": [
+        [
+          "Diameter",
+          "142,984 km"
+        ],
+        [
+          "Mass",
+          "1.90 × 10²⁷ kg (318 × Earth)"
+        ],
+        [
+          "Distance from Sun",
+          "5.20 AU · 778.5 million km"
+        ],
+        [
+          "Day length",
+          "9 h 56 min"
+        ],
+        [
+          "Year length",
+          "11.9 Earth years"
+        ],
+        [
+          "Average temp",
+          "−110 °C"
+        ],
+        [
+          "Moons",
+          "95 known (Io, Europa, Ganymede, Callisto, ...)"
+        ],
+        [
+          "Atmosphere",
+          "90% hydrogen, 10% helium"
+        ]
+      ],
+      "funFact": "Jupiter doesn't exactly orbit the Sun: it is so heavy that the two circle a shared balance point just outside the Sun's surface.",
+      "phenomena": [
+        {
+          "id": "greatRedSpot",
+          "label": "Great Red Spot",
+          "text": "The Great Red Spot is a giant storm in Jupiter's southern hemisphere, about 16,000 km wide, so Earth would fit inside it. Its winds reach around 430 km/h and it spins counter-clockwise, turning once about every 6 days. People have watched it since at least the 1830s, maybe even since 1665. It has been shrinking for the last 100 years and nobody knows for sure how long it will last.",
+          "video": {
+            "src": "videos/jupiter_great_red_spot_cassini.gif",
+            "caption": "Real photos from Cassini as it flew past Jupiter in October 2000, five days played as a loop. Watch the clouds turn counter-clockwise around the Great Red Spot (the oval at the bottom right). Black and white because Cassini took them through a blue filter.",
+            "credit": "NASA/JPL/University of Arizona, Cassini (PIA02829)."
+          }
+        }
+      ],
+      "real": {
+        "radius": 11.21,
+        "distance": 5.203
+      }
+    },
+    {
+      "id": "saturn",
+      "name": "Saturn",
+      "texture": "2k_saturn.jpg",
+      "ring": {
+        "texture": "2k_saturn_ring_alpha.png",
+        "inner": 1.24,
+        "outer": 2.27
+      },
+      "radius": 2.7,
+      "distance": 66,
+      "orbitDays": 10759.22,
+      "dayHours": 10.66,
+      "tiltDeg": 26.73,
+      "moons": [],
+      "g": 10.44,
+      "summary": "A gas giant with the biggest and brightest rings in the Solar System.",
+      "facts": [
+        [
+          "Diameter",
+          "120,536 km"
+        ],
+        [
+          "Mass",
+          "5.68 × 10²⁶ kg (95 × Earth)"
+        ],
+        [
+          "Distance from Sun",
+          "9.54 AU · 1.43 billion km"
+        ],
+        [
+          "Day length",
+          "10 h 39 min"
+        ],
+        [
+          "Year length",
+          "29.4 Earth years"
+        ],
+        [
+          "Average temp",
+          "−140 °C"
+        ],
+        [
+          "Moons",
+          "274 known (largest: Titan)"
+        ],
+        [
+          "Atmosphere",
+          "96% hydrogen, 3% helium"
+        ]
+      ],
+      "funFact": "Saturn is less dense than water: in a big enough bathtub, it would float.",
+      "phenomena": [
+        {
+          "id": "saturnHexagon",
+          "label": "North pole hexagon",
+          "text": "Around Saturn's north pole, a jet stream racing at about 320 km/h forms an almost perfect six-sided shape. Each side is about 14,500 km long, longer than Earth is wide. It was first seen by Voyager in 1981 and was still there when Cassini arrived in 2004, with a giant hurricane spinning in its center.",
+          "video": {
+            "src": "videos/saturn_hexagon_cassini.gif",
+            "caption": "Cassini looking straight down on Saturn's north pole for 10 hours on 10 December 2012. The jet stream flows around the hexagon's six sides and the hurricane spins in the middle. False colors: different colors stand for different wavelengths of light, to show cloud heights.",
+            "credit": "NASA/JPL-Caltech/SSI/Hampton University, Cassini (PIA17652)."
+          }
+        }
+      ],
+      "real": {
+        "radius": 9.45,
+        "distance": 9.537
+      }
+    },
+    {
+      "id": "uranus",
+      "name": "Uranus",
+      "texture": "2k_uranus.jpg",
+      "radius": 2,
+      "distance": 75,
+      "orbitDays": 30687,
+      "dayHours": 17.24,
+      "tiltDeg": 97.77,
+      "moons": [],
+      "g": 8.69,
+      "summary": "An ice giant that rolls around the Sun on its side, tinted blue-green by methane.",
+      "facts": [
+        [
+          "Diameter",
+          "51,118 km"
+        ],
+        [
+          "Mass",
+          "8.68 × 10²⁵ kg (14.5 × Earth)"
+        ],
+        [
+          "Distance from Sun",
+          "19.2 AU · 2.87 billion km"
+        ],
+        [
+          "Day length",
+          "17 h 14 min (retrograde)"
+        ],
+        [
+          "Year length",
+          "84 Earth years"
+        ],
+        [
+          "Average temp",
+          "−195 °C"
+        ],
+        [
+          "Moons",
+          "29 known (largest: Titania)"
+        ],
+        [
+          "Atmosphere",
+          "83% hydrogen, 15% helium, 2% methane"
+        ]
+      ],
+      "funFact": "Uranus is tilted 98°, so each pole gets about 42 years of nonstop sunlight followed by 42 years of darkness.",
+      "real": {
+        "radius": 4.01,
+        "distance": 19.19
+      },
+      "phenomena": [
+        {
+          "id": "uranusSeasons",
+          "label": "Sideways seasons",
+          "text": "Uranus is tipped over by 98°, so it rolls around the Sun on its side, and its axis keeps pointing the same way in space all year. Watch one Uranus year (84 Earth years) sped up: first the north pole faces the Sun and gets about 42 years of constant daylight, then at the equinox the Sun lights the equator, then the north pole turns away into about 42 years of darkness. Earth's 23° tilt gives us mild seasons; Uranus's gives the most extreme seasons in the Solar System.",
+          "video": {
+            "src": "videos/uranus_seasons_hubble.mp4",
+            "caption": "Hubble watched Uranus from 1994 to 1998. Over those four years the bright south pole turns away from us and the rings tilt: the seasons changing. (False colors: the images include infrared light, to show the clouds.)",
+            "credit": "NASA, Erich Karkoschka (Univ. of Arizona), Heidi Hammel (MIT) and STScI. Hubble, released 1999. Trimmed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "neptune",
+      "name": "Neptune",
+      "texture": "2k_neptune.jpg",
+      "radius": 1.95,
+      "distance": 90,
+      "orbitDays": 60190,
+      "dayHours": 16.11,
+      "tiltDeg": 28.32,
+      "moons": [],
+      "g": 11.15,
+      "summary": "The most distant planet: a dark blue ice giant with the fastest winds in the Solar System.",
+      "facts": [
+        [
+          "Diameter",
+          "49,528 km"
+        ],
+        [
+          "Mass",
+          "1.02 × 10²⁶ kg (17.1 × Earth)"
+        ],
+        [
+          "Distance from Sun",
+          "30.1 AU · 4.50 billion km"
+        ],
+        [
+          "Day length",
+          "16 h 6 min"
+        ],
+        [
+          "Year length",
+          "165 Earth years"
+        ],
+        [
+          "Average temp",
+          "−201 °C"
+        ],
+        [
+          "Moons",
+          "16 known (largest: Triton)"
+        ],
+        [
+          "Atmosphere",
+          "80% hydrogen, 19% helium, 1.5% methane"
+        ]
+      ],
+      "funFact": "Neptune's winds reach about 2,000 km/h. It was also the first planet found by mathematics before anyone saw it through a telescope.",
+      "real": {
+        "radius": 3.88,
+        "distance": 30.07
+      },
+      "phenomena": [
+        {
+          "id": "greatDarkSpot",
+          "label": "Great Dark Spot",
+          "text": "A storm about as wide as Earth forms in Neptune's clouds. It is a giant high-pressure vortex carried by the fastest winds in the Solar System, about 2,000 km/h. The bright white clouds on its edge are methane ice: air is pushed up over the storm and freezes, like clouds over a mountain. Voyager 2 photographed one in the south in 1989, and by 1994 Hubble found it gone; Hubble spotted a new one in the north in 2018. Neptune's dark spots form and vanish within a few years, while Jupiter's Great Red Spot has lasted over 150 years. Shown at true size; the time is sped up.",
+          "video": {
+            "src": "videos/neptune_great_dark_spot_voyager.mp4",
+            "caption": "Real photos of the Great Dark Spot taken by Voyager 2 in 1989, about 18 hours apart, played one after another. Watch the storm change shape and its white clouds come and go.",
+            "credit": "NASA/JPL, Voyager 2 (PIA00045). Seven frames played as a loop."
+          }
+        }
+      ]
+    }
+  ]
+}
