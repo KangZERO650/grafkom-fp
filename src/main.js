@@ -5,6 +5,7 @@ import { createPlanetFocus, HOME_CAMERA, easeInOut } from './scenes/PlanetFocus.
 import { createScaleToggle, REAL_HOME } from './sim/scale.js';
 import { createCompareView } from './scenes/CompareView.js';
 import { createKeyboardMove } from './controls/keyboardMove.js';
+import { createStartMenu } from './ui/startMenu.js';
 import './style.css';
 
 const DAYS_PER_SECOND = 10; // Earth year ≈ 36 s on screen
@@ -66,9 +67,13 @@ const focus = createPlanetFocus({
 });
 const compare = createCompareView({ renderer, onClose: () => { controls.enabled = true; } });
 // While a planet is focused the camera follows it, so WASD is off until the student goes back to the system view.
+// Start menu + About page (text in src/data/about.js). The solar system keeps turning behind the menu.
+const menu = createStartMenu();
+document.querySelector('#about-open').addEventListener('click', () => menu.openAbout());
+
 const keyboardMove = createKeyboardMove({
   camera, controls,
-  isBlocked: () => focus.active || compare.active,
+  isBlocked: () => focus.active || compare.active || menu.open,
   maxRange: () => THREE.MathUtils.lerp(150, 700, scale.value),
 });
 
@@ -105,9 +110,6 @@ compareBtn.addEventListener('click', () => {
   controls.enabled = false; // the system view is hidden: drags on the canvas must not move its camera
   compare.open();
 });
-const about = document.querySelector('#about');
-document.querySelector('#about-open').addEventListener('click', () => about.showModal());
-about.addEventListener('keydown', (e) => e.stopPropagation()); // keep Esc/WASD/arrows from also driving the scene behind it
 recenterBtn.addEventListener('click',() => { if (!focus.active && !camFlight) flyHome(1.2); });
 
 // Animation speed slider (0 = stopped). One speed drives both rotation and revolution,
