@@ -45,7 +45,12 @@
       {
         "id": "solarFlare",
         "label": "Solar flare",
-        "text": "A solar flare is a sudden burst of energy when twisted magnetic field lines above a sunspot snap and reconnect. Plasma rises along magnetic loops, and a coronal mass ejection (CME) can throw a cloud of charged particles into space. The flare's light reaches Earth in about 8 minutes; a CME takes 1 to 3 days and can cause auroras."
+        "text": "A solar flare is a sudden burst of energy when twisted magnetic field lines above a sunspot snap and reconnect. Plasma rises along magnetic loops, and a coronal mass ejection (CME) can throw a cloud of charged particles into space. The flare's light reaches Earth in about 8 minutes; a CME takes 1 to 3 days and can cause auroras.",
+        "video": {
+          "src": "videos/sun_flare_sdo.webm",
+          "caption": "The X8.7 flare of May 14, 2024, the strongest of the current solar cycle, seen by NASA's Solar Dynamics Observatory: the bright flash on the right edge of the Sun. The view is extreme-ultraviolet light (304 Å), colored orange, and three hours are sped up into 10 seconds.",
+          "credit": "NASA/SDO, NASA Scientific Visualization Studio (SVS 14592). Public domain. Via Wikimedia Commons."
+        }
       }
     ],
     "real": {

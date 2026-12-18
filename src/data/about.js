@@ -37,7 +37,7 @@ export const ABOUT = {
       name: 'Bramantya Saputra',
       nrp: '5025241098',
       role: 'Planet: Bumi (dan Bulan) & Mars',
-      work: ['Bumi, Bulan, dan Mars', 'Tampilan fokus planet: panel info dan uji gravitasi', 'Fenomena aurora dan badai debu, dengan video asli', 'Tombol skala, re-center, dan compare view'],
+      work: ['Bumi, Bulan, dan Mars', 'Tampilan fokus planet: panel info dan uji gravitasi', 'Fenomena aurora dan badai debu, dengan video asli', 'Tombol skala, re-center, dan compare view', 'Membantu fix permukaan Matahari dan solar flare'],
     },
     {
       name: 'Uwais Achmad',
@@ -55,7 +55,7 @@ export const ABOUT = {
       name: 'Farrel Jevanius Tjandra',
       nrp: '5025241259',
       role: 'Planet: Jupiter & Saturnus',
-      work: ['Jupiter dan Saturnus beserta cincinnya', 'Fenomena Jupiter dan Saturnus, dengan video asli', 'Detail permukaan Matahari dan solar flare'],
+      work: ['Jupiter dan Saturnus beserta cincinnya', 'Fenomena Jupiter dan Saturnus, dengan video asli', 'Detail permukaan Matahari dan solar flare', 'Membantu fix tampilan fokus planet dan uji gravitasi'],
     },
     {
       name: 'Semua anggota',
