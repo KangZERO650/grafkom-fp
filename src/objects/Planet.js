@@ -30,10 +30,21 @@ export function createRing(loader, ring, planetRadius) {
 
   const map = loader.load(`textures/${ring.texture}`);
   map.colorSpace = THREE.SRGBColorSpace;
-  const mesh = new THREE.Mesh(
-    geometry,
-    new THREE.MeshStandardMaterial({ map, side: THREE.DoubleSide, transparent: true, depthWrite: false, roughness: 1, metalness: 0 })
-  );
+  const material = new THREE.MeshStandardMaterial({ map, side: THREE.DoubleSide, transparent: true, depthWrite: false, roughness: 1, metalness: 0 });
+  // A flat ring is lit on one face only, so from the side away from the Sun it went black and vanished.
+  // Turn the normal toward the light instead: sunlight shines through the thin ring, a bit dimmer on the far side.
+  material.onBeforeCompile = (shader) => {
+    shader.fragmentShader = shader.fragmentShader.replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
+      #if NUM_POINT_LIGHTS > 0
+        vec3 toLight = pointLights[0].position + vViewPosition;
+      #elif NUM_DIR_LIGHTS > 0
+        vec3 toLight = directionalLights[0].direction;
+      #else
+        vec3 toLight = normal;
+      #endif
+      if (dot(normal, toLight) < 0.0) { normal = -normal; diffuseColor.rgb *= 0.6; }`);
+  };
+  const mesh = new THREE.Mesh(geometry, material);
   mesh.name = 'Ring';
   mesh.rotation.x = -Math.PI / 2; // RingGeometry lies in XY; lay it flat in the planet's equator
   return mesh;
